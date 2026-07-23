@@ -1,0 +1,11 @@
+{
+	"movement": {
+		"up": "W",
+		"down": "S",
+		"left": "A",
+		"right": "D",
+		"joystick": 1
+	},
+	"screenSize": [ 1920, 1080 ],
+	"musicVolume": 100
+}
