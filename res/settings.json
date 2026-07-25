@@ -7,5 +7,6 @@
 		"joystick": 1
 	},
 	"screenSize": [ 1920, 1080 ],
+	"worldSize": [300, 300],
 	"musicVolume": 100
 }

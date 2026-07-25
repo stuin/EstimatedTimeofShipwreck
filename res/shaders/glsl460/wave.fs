@@ -21,6 +21,7 @@ uniform float ampX = 5;
 uniform float ampY = 5;
 uniform float speedX = 2.5;
 uniform float speedY = -2.5;
+
 uniform float panX = 0.05;
 uniform float panY = -0.05;
 uniform vec2 offset;
