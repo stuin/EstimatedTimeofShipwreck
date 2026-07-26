@@ -1,0 +1,27 @@
+{
+	"movement": {
+		"up": "W",
+		"down": "S",
+		"left": "A",
+		"right": "D",
+		"joystick": 1
+	},
+	"view": {
+		"map": "X",
+		"map&1": "M",
+		"zoomIn": "SCROLLUP",
+		"zoomOut": "SCROLLDOWN",
+		"zoomIn&1": "PLUS",
+		"zoomOut&1": "MINUS"
+	},
+	"audio": {
+		"musicVolume": 100,
+		"ambientVolume": 100,
+		"effectsVolume": 100
+	},
+	"screenSize": [960, 960],
+	"minimapSize": [64, 64],
+	"minimapScale": 2,
+	"worldSize": [120, 120],
+	"worldSeed": 0
+}

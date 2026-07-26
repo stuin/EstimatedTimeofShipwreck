@@ -6,7 +6,22 @@
 		"right": "D",
 		"joystick": 1
 	},
-	"screenSize": [ 1920, 1080 ],
-	"worldSize": [300, 300],
-	"musicVolume": 100
+	"view": {
+		"map": "X",
+		"map&1": "M",
+		"zoomIn": "SCROLLUP",
+		"zoomOut": "SCROLLDOWN",
+		"zoomIn&1": "PLUS",
+		"zoomOut&1": "MINUS"
+	},
+	"audio": {
+		"musicVolume": 100,
+		"ambientVolume": 100,
+		"effectsVolume": 100
+	},
+	"screenSize": [1920, 1080],
+	"minimapSize": [64, 64],
+	"minimapScale": 4,
+	"worldSize": [250, 250],
+	"worldSeed": 0
 }

@@ -13,15 +13,11 @@ uniform vec4 colDiffuse;
 uniform float seconds;
 uniform vec2 size;
 
-uniform float freqX = 20;
-uniform float freqY = 20;
-uniform float ampX = 5;
-uniform float ampY = 5;
-uniform float speedX = 2.5;
-uniform float speedY = -2.5;
+uniform vec2 freq;
+uniform vec2 amp;
+uniform vec2 speed;
 
-uniform float panX = 0.05;
-uniform float panY = -0.05;
+uniform vec2 pan;
 uniform vec2 offset;
 
 void main()
@@ -33,8 +29,8 @@ void main()
     float boxTop = 0.0;
 
     vec2 p = fragTexCoord;
-    p.x += cos((fragTexCoord.y - boxTop)*freqX/(pixelWidth*750.0) + (seconds*speedX))*ampX*pixelWidth + seconds*panX + offset.x;
-    p.y += sin((fragTexCoord.x - boxLeft)*freqY*aspect/(pixelHeight*750.0) + (seconds*speedY))*ampY*pixelHeight + seconds*panY + offset.y;
+    p.x += cos((fragTexCoord.y - boxTop)*freq.x/(pixelWidth*750.0) + (seconds*speed.x))*amp.x*pixelWidth + seconds*pan.x + offset.x;
+    p.y += sin((fragTexCoord.x - boxLeft)*freq.y*aspect/(pixelHeight*750.0) + (seconds*speed.y))*amp.y*pixelHeight + seconds*pan.y + offset.y;
 
     gl_FragColor = texture2D(texture0, p)*colDiffuse*fragColor;
 }

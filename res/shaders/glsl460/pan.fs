@@ -15,8 +15,7 @@ uniform float seconds;
 
 uniform vec2 size;
 
-uniform float panX = 0.05;
-uniform float panY = -0.05;
+uniform vec2 pan;
 uniform vec2 offset;
 
 void main()
@@ -28,8 +27,8 @@ void main()
     float boxTop = 0.0;
 
     vec2 p = fragTexCoord;
-    p.x += seconds*panX + offset.x;
-    p.y += seconds*panY + offset.y;
+    p.x += seconds*pan.x + offset.x;
+    p.y += seconds*pan.y + offset.y;
 
     finalColor = texture(texture0, p)*colDiffuse*fragColor;
 }
